@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Górny Auto Serwis Katowice</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        background: #0d0d0d;
+        color: #fff;
+        line-height: 1.6;
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+    }
+
+    header {
+        background: #000;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 2px solid #ff0000;
+    }
+
+    header h1 {
+        color: #ff0000;
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .hero {
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background: radial-gradient(circle at top, #1a1a1a, #000);
+        padding: 20px;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+        color: #ff0000;
+    }
+
+    .hero p {
+        margin-top: 15px;
+        color: #ccc;
+    }
+
+    .btn {
+        margin-top: 25px;
+        padding: 12px 25px;
+        background: #ff0000;
+        border: none;
+        color: #fff;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #cc0000;
+        transform: scale(1.05);
+    }
+
+    section {
+        padding: 60px 40px;
+    }
+
+    h3 {
+        color: #ff0000;
+        margin-bottom: 20px;
+        font-size: 26px;
+    }
+
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: #111;
+        padding: 20px;
+        border-left: 3px solid #ff0000;
+        box-shadow: 0 0 10px rgba(255,0,0,0.2);
+    }
+
+    .advantages {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    .adv {
+        flex: 1;
+        min-width: 200px;
+        background: #111;
+        padding: 20px;
+        border: 1px solid #ff0000;
+    }
+
+    .faq-item {
+        background: #111;
+        margin-bottom: 10px;
+        padding: 15px;
+        cursor: pointer;
+        border-left: 3px solid #ff0000;
+    }
+
+    .faq-answer {
+        display: none;
+        margin-top: 10px;
+        color: #ccc;
+    }
+
+    .cta {
+        text-align: center;
+        background: #000;
+        border-top: 2px solid #ff0000;
+    }
+
+    .contact {
+        background: #111;
+        padding: 20px;
+        border: 1px solid #ff0000;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        color: #666;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Górny Auto Serwis Katowice</h1>
+    <div>📞 600 253 928</div>
+</header>
+
+<div class="hero">
+    <div>
+        <h2>Warsztat bez pierdolenia</h2>
+        <p>Naprawy, wynajem i sprzęt. Normalnie, konkretnie, bez bajek.</p>
+        <button class="btn">Zadzwoń teraz</button>
+    </div>
+</div>
+
+<section>
+    <h3>O firmie</h3>
+    <p>
+        Górny Auto Serwis Katowice to warsztat i firma usługowa działająca w Katowicach.
+        Robimy rzeczy związane z pojazdami, wynajmem i sprzętem budowlanym.
+        Bez marketingowego pierdzenia – jak coś się da zrobić, to mówimy, jak nie to też.
+    </p>
+    <br>
+    <p>[DO POTWIERDZENIA: dokładny adres, godziny otwarcia, historia firmy]</p>
+</section>
+
+<section>
+    <h3>Usługi</h3>
+    <div class="grid">
+
+        <div class="card">Wynajem i dzierżawa samochodów osobowych i furgonetek</div>
+        <div class="card">Wynajem maszyn i urządzeń budowlanych</div>
+        <div class="card">Zarządzanie nieruchomościami własnymi lub dzierżawionymi</div>
+        <div class="card">Konserwacja i naprawa pojazdów (bez motocykli)</div>
+        <div class="card">Diagnostyka techniczna pojazdów</div>
+        <div class="card">Serwis bieżący i przeglądy</div>
+
+    </div>
+</section>
+
+<section>
+    <h3>Co nas wyróżnia</h3>
+    <div class="advantages">
+        <div class="adv">Szybka reakcja – nie czekasz tygodniami jak u innych</div>
+        <div class="adv">Konkretne podejście – mówimy co jest grane bez ściemy</div>
+        <div class="adv">Szeroki zakres usług – od auta po sprzęt budowlany</div>
+    </div>
+</section>
+
+<section>
+    <h3>FAQ</h3>
+
+    <div class="faq-item">
+        Czy trzeba umawiać wizytę?
+        <div class="faq-answer">Lepiej zadzwonić wcześniej, bo jak wpadniesz z buta to może być kolejka.</div>
+    </div>
+
+    <div class="faq-item">
+        Czy robicie wszystko od ręki?
+        <div class="faq-answer">Nie wszystko. Jak coś jest poważniejsze, to trzeba zostawić auto.</div>
+    </div>
+
+    <div class="faq-item">
+        Czy wynajem jest dostępny od ręki?
+        <div class="faq-answer">Zależy od dostępności – najlepiej zadzwonić i sprawdzić.</div>
+    </div>
+
+</section>
+
+<section class="cta">
+    <h3>Masz problem z autem?</h3>
+    <p>Dzwoń i ogarniamy temat.</p>
+    <button class="btn">600 253 928</button>
+</section>
+
+<section>
+    <h3>Kontakt</h3>
+    <div class="contact">
+        Telefon: 600 253 928 <br>
+        Miasto: Katowice <br>
+        [DO POTWIERDZENIA: email, adres, mapka Google]
+    </div>
+</section>
+
+<footer>
+    © Górny Auto Serwis Katowice – demo strona
+</footer>
+
+<script>
+    document.querySelectorAll(".faq-item").forEach(item => {
+        item.addEventListener("click", () => {
+            const ans = item.querySelector(".faq-answer");
+            ans.style.display = ans.style.display === "block" ? "none" : "block";
+        });
+    });
+
+    document.querySelectorAll(".btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+            window.location.href = "tel:600253928";
+        });
+    });
+</script>
+
+</body>
+</html>
